@@ -3,78 +3,112 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Garden of Worlds — Chapter 1</title>
+<title>Garden of Worlds — by MR. TOFU</title>
 <style>
   body { margin:0; background:#07090d; color:#e8e4d8; font-family: Georgia, 'Times New Roman', serif; }
-  header { text-align:center; padding:36px 16px 8px; }
-  h1 { margin:0; font-size:24px; letter-spacing:3px; color:#c9a227; font-weight:normal; }
-  .credit { margin-top:6px; font-size:13px; color:#7d7663; letter-spacing:1px; }
-  .meta { margin-top:10px; font-size:13px; color:#b9b2a0; }
-  main { max-width:720px; margin:0 auto; padding:20px 0 40px; }
-  img { display:block; width:100%; height:auto; margin:0; }
+  .toolbar { position:sticky; top:0; z-index:20; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 16px; padding:10px 16px; background:#0a0d12; border-bottom:1px solid #2c3a2e; }
+  .toolbar .brand { color:#c9a227; text-decoration:none; letter-spacing:3px; font-size:16px; white-space:nowrap; }
+  .toolbar .tools { display:flex; flex-wrap:wrap; align-items:center; gap:6px 14px; }
+  .toolbar .tools a { color:#e8e4d8; text-decoration:none; font-size:14px; letter-spacing:1px; }
+  .toolbar .tools a:hover, .toolbar .tools a:active { color:#c9a227; }
+  .chsel { background:#0d120c; color:#e8e4d8; border:1px solid #2c3a2e; font-family:inherit; font-size:14px; padding:5px 6px; max-width:220px; }
+  header { text-align:center; padding:40px 16px 10px; }
+  h1 { margin:0; font-size:30px; letter-spacing:4px; color:#c9a227; font-weight:normal; }
+  .credit { margin-top:8px; font-size:14px; color:#7d7663; letter-spacing:1px; }
+  .tagline { margin:22px auto 0; max-width:520px; padding:0 16px; text-align:center; font-size:15px; line-height:1.6; color:#b9b2a0; }
+  .hero { max-width:760px; margin:26px auto 0; padding:0 16px; }
+  .hero img { display:block; width:100%; height:auto; border:1px solid #2c3a2e; }
+  .hero .caption { margin-top:10px; text-align:center; font-size:13px; color:#7d7663; letter-spacing:1px; line-height:1.6; }
+  .shelf { display:flex; gap:12px; max-width:760px; margin:18px auto 0; padding:0 16px; }
+  .book { flex:1; border:1px solid #2c3a2e; background:#0d120c; padding:16px 14px; text-align:center; text-decoration:none; }
+  a.book:hover, a.book:active { border-color:#c9a227; }
+  .book .bnum { font-size:11px; letter-spacing:2px; color:#7d7663; }
+  .book .btitle { display:block; margin-top:6px; font-size:16px; letter-spacing:1px; color:#e8e4d8; line-height:1.4; }
+  .book .bsub { display:block; margin-top:6px; font-size:12px; color:#b9b2a0; line-height:1.5; }
+  .book.empty { opacity:.55; border-style:dashed; }
+  .book.empty .btitle { color:#7d7663; font-style:italic; }
+  main { max-width:560px; margin:0 auto; padding:28px 16px 40px; }
+  .sectionhead { margin:34px 0 14px; font-size:13px; letter-spacing:3px; color:#7d7663; text-align:center; }
+  .about { border:1px solid #2c3a2e; background:#0b0e13; padding:22px 24px; text-align:center; }
+  .about .genres { font-size:13px; letter-spacing:2px; color:#c9a227; line-height:1.9; }
+  .about p { margin:14px 0 0; font-size:15px; line-height:1.7; color:#d8d2c2; }
+  .about .closing { color:#b9b2a0; font-style:italic; }
+  .chapter { display:block; border:1px solid #2c3a2e; background:#0d120c; padding:20px 22px; margin:0 0 16px; text-decoration:none; }
+  .chapter .num { font-size:12px; letter-spacing:2px; color:#7d7663; }
+  .chapter .title { display:block; margin-top:6px; font-size:20px; color:#e8e4d8; }
+  .chapter .sub { display:block; margin-top:6px; font-size:13px; color:#b9b2a0; line-height:1.5; }
+  a.chapter:active, a.chapter:hover { border-color:#c9a227; }
+  .chapter.soon { opacity:.65; }
+  .badge { display:inline-block; margin-left:10px; padding:2px 8px; border:1px solid #c9a227; color:#c9a227; font-size:11px; letter-spacing:2px; vertical-align:middle; }
   footer { text-align:center; padding:10px 16px 44px; color:#7d7663; font-size:13px; }
-  .backlink { color:#c9a227; text-decoration:none; }
-  .backlink:hover { text-decoration:underline; }
 </style>
 </head>
 <body>
+<nav class="toolbar">
+  <a class="brand" href="index.html">GARDEN OF WORLDS</a>
+  <div class="tools">
+    <a href="index.html">Home</a>
+    <a href="map.html">Map</a>
+    <a href="chapter1.html">Chapter 1</a>
+    <a href="index.html#about">About</a>
+    <select class="chsel" aria-label="Select a chapter" onchange="if(this.value){window.location.href=this.value;}">
+      <option value="" selected>Select chapter…</option>
+      <option value="chapter1.html">Chapter 1 — The Gardener and the Unchosen</option>
+      <option value="" disabled>Chapter 2 — Coming Soon</option>
+    </select>
+  </div>
+</nav>
 <header>
   <h1>GARDEN OF WORLDS</h1>
   <div class="credit">by MR. TOFU</div>
-  <div class="meta">Chapter 1 — The Gardener and the Unchosen &nbsp;·&nbsp; 50 pages</div>
 </header>
+<p class="tagline">High above everything, a quiet gardener tends 14,000,807 worlds growing in glass cubes. Down in one of them, a poor boy with no beast, no money and no future is about to meet the most ordinary beast nobody wanted.</p>
+<div class="hero">
+  <img src="hero.jpg" alt="The gardener at his writing table, ledger open and tea beside him, his bookshelf waiting behind">
+  <p class="caption">The gardener writes. Behind him, the shelf — every story he tends takes its place there, one book at a time.</p>
+</div>
+<div class="shelf">
+  <a class="book" href="chapter1.html">
+    <span class="bnum">BOOK ONE</span>
+    <span class="btitle">GARDEN OF WORLDS</span>
+    <span class="bsub">On the shelf now — take it down and read from Chapter 1.</span>
+  </a>
+  <div class="book empty">
+    <span class="bnum">NEXT ON THE SHELF</span>
+    <span class="btitle">Yet unwritten</span>
+    <span class="bsub">An empty space, waiting for its story.</span>
+  </div>
+  <div class="book empty">
+    <span class="bnum">NEXT ON THE SHELF</span>
+    <span class="btitle">Yet unwritten</span>
+    <span class="bsub">An empty space, waiting for its story.</span>
+  </div>
+</div>
 <main>
-  <img src="chapter1/01.jpg" alt="Chapter 1, page 1">
-  <img src="chapter1/02.jpg" alt="Chapter 1, page 2">
-  <img src="chapter1/03.jpg" alt="Chapter 1, page 3">
-  <img src="chapter1/04.jpg" alt="Chapter 1, page 4">
-  <img src="chapter1/05.jpg" alt="Chapter 1, page 5">
-  <img src="chapter1/06.jpg" alt="Chapter 1, page 6">
-  <img src="chapter1/07.jpg" alt="Chapter 1, page 7">
-  <img src="chapter1/08.jpg" alt="Chapter 1, page 8">
-  <img src="chapter1/09.jpg" alt="Chapter 1, page 9">
-  <img src="chapter1/10.jpg" alt="Chapter 1, page 10">
-  <img src="chapter1/11.jpg" alt="Chapter 1, page 11">
-  <img src="chapter1/12.jpg" alt="Chapter 1, page 12">
-  <img src="chapter1/13.jpg" alt="Chapter 1, page 13">
-  <img src="chapter1/14.jpg" alt="Chapter 1, page 14">
-  <img src="chapter1/15.jpg" alt="Chapter 1, page 15">
-  <img src="chapter1/16.jpg" alt="Chapter 1, page 16">
-  <img src="chapter1/17.jpg" alt="Chapter 1, page 17">
-  <img src="chapter1/18.jpg" alt="Chapter 1, page 18">
-  <img src="chapter1/19.jpg" alt="Chapter 1, page 19">
-  <img src="chapter1/20.jpg" alt="Chapter 1, page 20">
-  <img src="chapter1/21.jpg" alt="Chapter 1, page 21">
-  <img src="chapter1/22.jpg" alt="Chapter 1, page 22">
-  <img src="chapter1/23.jpg" alt="Chapter 1, page 23">
-  <img src="chapter1/24.jpg" alt="Chapter 1, page 24">
-  <img src="chapter1/25.jpg" alt="Chapter 1, page 25">
-  <img src="chapter1/26.jpg" alt="Chapter 1, page 26">
-  <img src="chapter1/27.jpg" alt="Chapter 1, page 27">
-  <img src="chapter1/28.jpg" alt="Chapter 1, page 28">
-  <img src="chapter1/29.jpg" alt="Chapter 1, page 29">
-  <img src="chapter1/30.jpg" alt="Chapter 1, page 30">
-  <img src="chapter1/31.jpg" alt="Chapter 1, page 31">
-  <img src="chapter1/32.jpg" alt="Chapter 1, page 32">
-  <img src="chapter1/33.jpg" alt="Chapter 1, page 33">
-  <img src="chapter1/34.jpg" alt="Chapter 1, page 34">
-  <img src="chapter1/35.jpg" alt="Chapter 1, page 35">
-  <img src="chapter1/36.jpg" alt="Chapter 1, page 36">
-  <img src="chapter1/37.jpg" alt="Chapter 1, page 37">
-  <img src="chapter1/38.jpg" alt="Chapter 1, page 38">
-  <img src="chapter1/39.jpg" alt="Chapter 1, page 39">
-  <img src="chapter1/40.jpg" alt="Chapter 1, page 40">
-  <img src="chapter1/41.jpg" alt="Chapter 1, page 41">
-  <img src="chapter1/42.jpg" alt="Chapter 1, page 42">
-  <img src="chapter1/43.jpg" alt="Chapter 1, page 43">
-  <img src="chapter1/44.jpg" alt="Chapter 1, page 44">
-  <img src="chapter1/45.jpg" alt="Chapter 1, page 45">
-  <img src="chapter1/46.jpg" alt="Chapter 1, page 46">
-  <img src="chapter1/47.jpg" alt="Chapter 1, page 47">
-  <img src="chapter1/48.jpg" alt="Chapter 1, page 48">
-  <img src="chapter1/49.jpg" alt="Chapter 1, page 49">
-  <img src="chapter1/50.jpg" alt="Chapter 1, page 50">
+  <div class="sectionhead">READ IN ORDER</div>
+  <a class="chapter" href="map.html">
+    <span class="num">THE WORLD</span>
+    <span class="title">Map of Luzon</span>
+    <span class="sub">The continent Atom calls home: eight kingdoms of the Romano Empire, the capital Lamina, and the Emperor's own crown lands.</span>
+  </a>
+  <a class="chapter" href="chapter1.html">
+    <span class="num">CHAPTER 1</span>
+    <span class="title">The Gardener and the Unchosen</span>
+    <span class="sub">Atom has nothing. Then, deep in the forest, he meets the most ordinary beast nobody wanted — and the gardener decides to interfere.</span>
+  </a>
+  <div class="chapter soon">
+    <span class="num">CHAPTER 2</span>
+    <span class="title">Chapter 2<span class="badge">COMING SOON</span></span>
+    <span class="sub">The next chapter is on its way. It will appear here — in order, right after Chapter 1 — the moment it is ready.</span>
+  </div>
+
+  <div class="sectionhead" id="about">ABOUT</div>
+  <section class="about">
+    <div class="genres">GARDEN OF WORLDS by MR. TOFU<br>Fantasy · Adventure · Comedy · World Building · Beast Taming</div>
+    <p>Beyond space and time, a gardener tends 14,000,807 worlds, each growing inside a glass cube. In one small world, a poor boy nobody chose bonds with the most ordinary beast nobody wanted — and the gardener starts checking that world first.</p>
+    <p class="closing">And this is only one world in the garden. The story will expand to different worlds.</p>
+  </section>
 </main>
-<footer>— End of Chapter 1 —</footer>
+<footer>Garden of Worlds — a vertical-scroll manhwa by MR. TOFU</footer>
 </body>
 </html>

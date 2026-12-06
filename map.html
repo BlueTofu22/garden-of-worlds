@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garden of Worlds — Map of Luzon</title>
+<style>
+  body { margin:0; background:#07090d; color:#e8e4d8; font-family: Georgia, 'Times New Roman', serif; }
+  .toolbar { position:sticky; top:0; z-index:20; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 16px; padding:10px 16px; background:#0a0d12; border-bottom:1px solid #2c3a2e; }
+  .toolbar .brand { color:#c9a227; text-decoration:none; letter-spacing:3px; font-size:16px; white-space:nowrap; }
+  .toolbar .tools { display:flex; flex-wrap:wrap; align-items:center; gap:6px 14px; }
+  .toolbar .tools a { color:#e8e4d8; text-decoration:none; font-size:14px; letter-spacing:1px; }
+  .toolbar .tools a:hover, .toolbar .tools a:active { color:#c9a227; }
+  .chsel { background:#0d120c; color:#e8e4d8; border:1px solid #2c3a2e; font-family:inherit; font-size:14px; padding:5px 6px; max-width:220px; }
+  header { text-align:center; padding:28px 16px 8px; }
+  h1 { margin:0; font-size:26px; letter-spacing:3px; color:#c9a227; font-weight:normal; }
+  h2 { margin:6px 0 0; font-size:17px; font-weight:normal; color:#b9b2a0; }
+  .credit { margin-top:6px; font-size:13px; color:#7d7663; letter-spacing:1px; }
+  main { max-width:900px; margin:0 auto; padding:10px 0 30px; }
+  img { display:block; width:100%; height:auto; }
+  .note { max-width:560px; margin:14px auto 0; padding:0 16px; text-align:center; font-size:14px; line-height:1.6; color:#b9b2a0; }
+  footer { text-align:center; padding:24px 16px 40px; color:#7d7663; font-size:14px; }
+  footer a, .backlink { color:#c9a227; text-decoration:none; }
+  .backlink { display:inline-block; margin-top:10px; font-size:14px; }
+</style>
+</head>
+<body>
+<nav class="toolbar">
+  <a class="brand" href="index.html">GARDEN OF WORLDS</a>
+  <div class="tools">
+    <a href="index.html">Home</a>
+    <a href="map.html">Map</a>
+    <a href="chapter1.html">Chapter 1</a>
+    <a href="index.html#about">About</a>
+    <select class="chsel" aria-label="Select a chapter" onchange="if(this.value){window.location.href=this.value;}">
+      <option value="" selected>Select chapter…</option>
+      <option value="chapter1.html">Chapter 1 — The Gardener and the Unchosen</option>
+      <option value="" disabled>Chapter 2 — Coming Soon</option>
+    </select>
+  </div>
+</nav>
+<header>
+  <h1>GARDEN OF WORLDS</h1>
+  <h2>The Map of Luzon — the Romano Empire</h2>
+  <div class="credit">by MR. TOFU</div>
+</header>
+<main>
+  <img src="map.jpg" alt="Map of Luzon — the eight kingdoms of the Romano Empire">
+  <p class="note">The continent of Luzon: eight kingdoms under the Romano Empire — Isabela, Pangasin, Pampaga, Batanga, Sebu, Iloila, Boholia and Daval — and the gold crown lands the Emperor holds himself, around the capital Lamina and across the long island in the east. Pinch to zoom.</p>
+</main>
+<footer><a class="backlink" href="index.html">&#8592; Back to home — all chapters</a></footer>
+</body>
+</html>
